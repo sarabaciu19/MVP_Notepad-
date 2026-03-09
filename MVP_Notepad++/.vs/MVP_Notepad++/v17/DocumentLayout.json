@@ -3,8 +3,56 @@
   "WorkspaceRootPath": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\dialogs\\aboutdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\dialogs\\aboutdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\dialogs\\aboutdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\dialogs\\aboutdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\utilities\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\utilities\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\models\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\models\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\models\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\models\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|c:\\mac\\home\\documents\\github\\mvp_notepad-\\mvp_notepad\u002B\u002B\\mvp_notepad\u002B\u002B\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80999F6B-D0C7-4FB4-A245-BE3A02444907}|MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj|solutionrelative:mvp_notepad\u002B\u002B\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +62,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,15 +78,168 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "AboutDialog.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T22:40:33.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:35:27.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AboutDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\Dialogs\\AboutDialog.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:34:41.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:30:47.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MainWindow.xaml.cs",
               "RelativeToolTip": "MVP_Notepad\u002B\u002B\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwDQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-03T13:24:17.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MVP_Notepad\u002B\u002B.csproj",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj*",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T22:02:16.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\MainWindow.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\MainWindow.xaml*",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-08T22:14:26.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Utilities\\FileHelper.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\Utilities\\FileHelper.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Utilities\\FileHelper.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\Utilities\\FileHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:35:15.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileSystemItem.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Models\\FileSystemItem.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\Models\\FileSystemItem.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Models\\FileSystemItem.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\Models\\FileSystemItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:35:08.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileItem.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Models\\FileItem.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\Models\\FileItem.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\Models\\FileItem.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\Models\\FileItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:35:02.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\App.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\App.xaml.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:20:09.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\App.xaml",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\App.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\App.xaml",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T21:19:18.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MVP_Notepad\u002B\u002B\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Mac\\Home\\Documents\\GitHub\\MVP_Notepad-\\MVP_Notepad\u002B\u002B\\MVP_Notepad\u002B\u002B\\AssemblyInfo.cs",
+              "RelativeToolTip": "MVP_Notepad\u002B\u002B\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:20:06.238Z",
               "EditorCaption": ""
             }
           ]

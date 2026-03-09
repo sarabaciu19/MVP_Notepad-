@@ -1,14 +1,10 @@
-﻿using System.Configuration;
-using System.Data;
+﻿#nullable enable
 using System.Windows;
 
-namespace MVP_Notepad__
+namespace NotepadPlusPlus
 {
-    /// <summary>
-    /// Interaction logic for App.xaml
-    /// </summary>
     public partial class App : Application
     {
+        // Let XAML StartupUri handle the main window creation
     }
-
 }

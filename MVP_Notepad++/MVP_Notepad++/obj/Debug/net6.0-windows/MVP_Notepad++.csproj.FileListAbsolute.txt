@@ -1,0 +1,14 @@
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.csproj.AssemblyReference.cache
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\App.baml
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\App.g.cs
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\NotepadPlusPlus_MarkupCompile.cache
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\NotepadPlusPlus.g.resources
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.AssemblyInfoInputs.cache
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.AssemblyInfo.cs
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.csproj.CoreCompileInputs.cache
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\MVP_Notepad++.sourcelink.json
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\Dialogs\AboutDialog.baml
+C:\Mac\Home\Documents\GitHub\MVP_Notepad-\MVP_Notepad++\MVP_Notepad++\obj\Debug\net6.0-windows\Dialogs\AboutDialog.g.cs

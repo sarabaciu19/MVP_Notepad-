@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVP_Notepad++")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c9ec3bb6ff1e7141fec88b8c5876a845491491d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a30e9d9b378bf4491c6dc8cebbd9a6bfb75ea5a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVP_Notepad++")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVP_Notepad++")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
